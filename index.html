@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Screen - GTA V Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading-container">
+        <!-- Server Logo -->
+        <div class="server-logo-container" id="serverLogoContainer">
+            <img src="images/server-logo.png" alt="Server Logo" id="serverLogo" class="server-logo">
+        </div>
+
+        <!-- Server Name -->
+        <div class="server-name-container">
+            <h2 class="server-name" id="serverName">Your Server Name</h2>
+        </div>
+
+        <!-- Overlay Images (Animated transparent images) -->
+        <div class="overlay-images-container" id="overlayImagesContainer"></div>
+
+        <!-- Tips Section -->
+        <div class="tips-container">
+            <div class="tips-label" id="tipLabel">TIP</div>
+            <div class="tips-text" id="tipsText">Loading...</div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" id="progressText">0%</div>
+        </div>
+
+        <!-- Background Images -->
+        <div class="background-images" id="backgroundImages"></div>
+        
+        <!-- Background Pattern -->
+        <div class="background-pattern"></div>
+        
+        <!-- Overlay pour assombrir les images -->
+        <div class="background-overlay"></div>
+    </div>
+
+    <!-- Audio Background -->
+    <audio id="backgroundAudio" loop preload="auto" crossorigin="anonymous">
+        <!-- Audio file will be loaded via JavaScript -->
+    </audio>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
